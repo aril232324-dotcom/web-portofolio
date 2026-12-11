@@ -9,8 +9,7 @@
 body{background:#0a1128;color:#fff;line-height:1.6}
 a{color:#4da8ff;text-decoration:none}
 header{display:flex;justify-content:space-between;align-items:center;padding:20px 8%}
-.logo{font-weight:800;font-size:22px}
-.logo span{color:#4da8ff}
+.logo{font-weight:800;font-size:22px}.logo span{color:#4da8ff}
 nav a{margin-left:22px;color:#fff}
 .hero{display:flex;justify-content:space-between;align-items:center;padding:70px 8%;gap:30px;flex-wrap:wrap}
 .hero h1{font-size:50px;line-height:1.1}
@@ -18,33 +17,19 @@ nav a{margin-left:22px;color:#fff}
 .badge{background:#13244a;border:1px solid #4da8ff;padding:6px 14px;border-radius:20px;font-size:14px;display:inline-block;margin:15px 0}
 .btn{background:#4da8ff;color:#0a1128;padding:12px 24px;border-radius:8px;font-weight:700;display:inline-block}
 .btn-outline{border:1px solid #4da8ff;color:#fff;padding:12px 24px;border-radius:8px;margin-left:10px}
-..profile-img{width:260px;height:260px;object-fit:cover;object-position:top center;border-radius:50%;border:4px solid #4da8ff;box-shadow:0 0 40px rgba(77,168,255,.4);background:#fff}
-section{padding:50px 8%}
-h2{font-size:32px;margin-bottom:20px}
+.profile-img{width:260px;height:260px;object-fit:cover;object-position:center;border-radius:50%;border:4px solid #4da8ff;box-shadow:0 0 40px rgba(77,168,255,.4)}
+section{padding:50px 8%} h2{font-size:32px;margin-bottom:20px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
 .card{background:#13244a;padding:22px;border-radius:14px;border:1px solid #1e3a6b}
 .card h3{margin:10px 0}
 .timeline p{margin:8px 0;padding-left:15px;border-left:3px solid #4da8ff}
-.skill{margin:12px 0}
-.bar{height:8px;background:#1e3a6b;border-radius:10px;overflow:hidden}
-.bar div{height:100%;background:#4da8ff}
+.skill{margin:12px 0} .bar{height:8px;background:#1e3a6b;border-radius:10px;overflow:hidden} .bar div{height:100%;background:#4da8ff}
 footer{text-align:center;padding:30px;background:#070d1f}
-@media(max-width:700px){.hero h1{font-size:36px}.profile-img{width:250px;height:250px}}
+@media(max-width:700px){.hero h1{font-size:36px}.profile-img{width:220px;height:220px}}
 </style>
 </head>
 <body>
-
-<header>
-<div class="logo">MH <span>.</span></div>
-<nav>
-<a href="#about">About</a>
-<a href="#pendidikan">Pendidikan</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#contact">Contact</a>
-</nav>
-</header>
-
+<header><div class="logo">MH <span>.</span></div><nav><a href="#about">About</a><a href="#pendidikan">Pendidikan</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
 <div class="hero">
   <div>
     <h1>Masaril Harom<span>Mahasiswa S1 Teknologi Informasi<br>Universitas Teknologi Mataram</span></h1>
@@ -53,48 +38,22 @@ footer{text-align:center;padding:30px;background:#070d1f}
     <a class="btn" href="#projects">Lihat Projects →</a>
     <a class="btn-outline" href="https://instagram.com/masaril_harom" target="_blank">Instagram</a>
   </div>
-  <img src="profile.jpg"alt="Masaril Harom" class="profile-img">
+  <img src="profile.jpg" alt="Masaril Harom" class="profile-img">
 </div>
-
-<section id="about">
-<h2>Tentang Saya</h2>
-<p>Mahasiswa S1 Teknologi Informasi Universitas Teknologi Mataram angkatan 2025. Berasal dari jurusan Bahasa di MA Abu Dar Da.</p>
-</section>
-
-<section id="pendidikan">
-<h2>Pendidikan</h2>
-<div class="timeline">
-<p><b>Universitas Teknologi Mataram</b> — S1 Teknologi Informasi (2025 – Sekarang)</p>
-<p><b>MA Abu Dar Da</b> — Jurusan Bahasa (2022 – 2025)</p>
-<p><b>MTs Abu Dar Da</b> (2019 – 2022)</p>
-</div>
-</section>
-
-<section id="skills">
-<h2>Keahlian</h2>
+<section id="about"><h2>Tentang Saya</h2><p>Mahasiswa S1 Teknologi Informasi Universitas Teknologi Mataram angkatan 2025. Berasal dari jurusan Bahasa di MA Abu Dar Da.</p></section>
+<section id="pendidikan"><h2>Pendidikan</h2><div class="timeline"><p><b>Universitas Teknologi Mataram</b> — S1 Teknologi Informasi (2025 – Sekarang)</p><p><b>MA Abu Dar Da</b> — Jurusan Bahasa (2022 – 2025)</p><p><b>MTs Abu Dar Da</b> (2019 – 2022)</p></div></section>
+<section id="skills"><h2>Keahlian</h2>
 <div class="skill">HTML / CSS<div class="bar"><div style="width:75%"></div></div></div>
 <div class="skill">Python (Dasar)<div class="bar"><div style="width:60%"></div></div></div>
 <div class="skill">AI (Dasar)<div class="bar"><div style="width:55%"></div></div></div>
 <div class="skill">Video Editing - CapCut<div class="bar"><div style="width:80%"></div></div></div>
-<div class="skill">Komunikasi & Kerja Sama Tim<div class="bar"><div style="width:85%"></div></div></div>
 </section>
-
-<section id="projects">
-<h2>Projects</h2>
-<div class="grid">
+<section id="projects"><h2>Projects</h2><div class="grid">
 <div class="card"><small>Web • HTML & CSS</small><h3>Portfolio Website Pribadi</h3><p>Website portfolio pribadi yang menampilkan profil, pendidikan, dan project.</p><br><a href="https://aril232324-dotcom.github.io/web-portofolio/">Lihat Live →</a></div>
 <div class="card"><small>Konten • Video Editing</small><h3>Konten Edukasi TikTok</h3><p>Membuat konten edukasi melalui video editing di CapCut.</p><br><a href="https://instagram.com/masaril_harom">Lihat IG →</a></div>
 <div class="card"><small>AI • Python</small><h3>Belajar AI & Python</h3><p>Mempelajari dasar AI dan Python sebagai fondasi project AI selanjutnya.</p><br><a href="#">On Progress →</a></div>
-</div>
-</section>
-
-<section id="contact">
-<h2>Contact Me</h2>
-<p>Email: aril232324@email.com<br>Instagram: @masaril_harom<br>Lokasi: Mataram, NTB</p><br>
-<a class="btn" href="mailto:aril232324@email.com">Kirim Email</a>
-</section>
-
+</div></section>
+<section id="contact"><h2>Contact Me</h2><p>Email: aril232324@email.com<br>Instagram: @masaril_harom<br>Lokasi: Mataram, NTB</p><br><a class="btn" href="mailto:aril232324@email.com">Kirim Email</a></section>
 <footer>© 2026 Masaril Harom • Universitas Teknologi Mataram</footer>
-
 </body>
 </html>
