@@ -1,309 +1,100 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Personal Portfolio | Professional Profile</title>
-    <link rel="stylesheet" href="ASSETS/CSS/style.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-    />
-  </head>
-  <body>
-    <header class="navbar">
-      <div class="container nav-content">
-        <a href="#home" class="logo">PORTO<span>FOLIO.</span></a>
-        <nav id="navMenu">
-          <a href="#home">Home</a><a href="#about">About</a
-          ><a href="#skills">Skills</a> <a href="#experience">Experience</a
-          ><a href="#research">Research</a><a href="#contact">Contact</a>
-        </nav>
-        <a href="#contact" class="nav-button"
-          >Let's Talk <i class="fas fa-arrow-right"></i
-        ></a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
-          <i class="fas fa-bars"></i>
-        </button>
-      </div>
-    </header>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Masaril Harom | TI UTM</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#0a1128;color:#fff;line-height:1.6}
+a{color:#4da8ff;text-decoration:none}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 8%}
+.logo{font-weight:800;font-size:22px}
+.logo span{color:#4da8ff}
+nav a{margin-left:22px;color:#fff}
+.hero{display:flex;justify-content:space-between;align-items:center;padding:70px 8%;gap:30px;flex-wrap:wrap}
+.hero h1{font-size:50px;line-height:1.1}
+.hero h1 span{color:#4da8ff;font-size:26px;display:block;margin-top:10px}
+.badge{background:#13244a;border:1px solid #4da8ff;padding:6px 14px;border-radius:20px;font-size:14px;display:inline-block;margin:15px 0}
+.btn{background:#4da8ff;color:#0a1128;padding:12px 24px;border-radius:8px;font-weight:700;display:inline-block}
+.btn-outline{border:1px solid #4da8ff;color:#fff;padding:12px 24px;border-radius:8px;margin-left:10px}
+.profile-img{width:320px;height:320px;object-fit:cover;border-radius:50%;border:4px solid #4da8ff;box-shadow:0 0 40px rgba(77,168,255,.4)}
+section{padding:50px 8%}
+h2{font-size:32px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:#13244a;padding:22px;border-radius:14px;border:1px solid #1e3a6b}
+.card h3{margin:10px 0}
+.timeline p{margin:8px 0;padding-left:15px;border-left:3px solid #4da8ff}
+.skill{margin:12px 0}
+.bar{height:8px;background:#1e3a6b;border-radius:10px;overflow:hidden}
+.bar div{height:100%;background:#4da8ff}
+footer{text-align:center;padding:30px;background:#070d1f}
+@media(max-width:700px){.hero h1{font-size:36px}.profile-img{width:250px;height:250px}}
+</style>
+</head>
+<body>
 
-    <section class="hero" id="home">
-      <div class="container hero-content">
-        <div class="hero-text">
-          <span class="welcome">WELCOME TO MY PORTFOLIO</span>
-          <h1>Hello, I'm<br /><span>masaril harom</span></h1>
-          <h2>Mahasiswa | Development | AI Enthusiast</h2>
-          <p>
-            Saya adalah mahasiswa Teknologi Informasi.
-             Saya suka ngulik AI, Machine Learning,dan Computer Vision, dan lagi
-             belajar bikin teknologi yang beneran kepake di kehidupan sehari-hari,
-              Saya percaya teknologi yang bagus itu yang sederhana,bermanfaat, 
-              dan bisa dipakai semua orang.
-          </p>
-          <div class="hero-buttons">
-            <a href="ASSETS/CV-Masaril.pdf.pdf" class="btn-primary" download>Download CV</a>
-            <a href="#about" class="btn-primary">Explore My Profile</a>
-            <a href="#contact" class="btn-outline">Contact Me</a>
-          </div>
-          <div class="social-links"  >
-            <a href="https://www.instagram.com/masaril_harom?fqnt=MTU5ODZibzJpamxnZQ==" aria-label="Instagram"
-              ><i class="fab fa-instagram"></i
-            ></a>
-            <a href="https://www.tiktok.com/@masaril_harom?_r=1&_t=ZS-9BwpwmBUduf"><i class="fab fa-tiktok"></i></a>
-            <a href="https://youtube.com/@ariel-r6c3h?si=Odakw57cWUrpPDnx"><i class="fab fa-youtube"></i></a>
-          </div>
-        </div>
-        <div class="hero-image">
-          <div class="image-bg"></div>
-          <img
-            src="ASSETS/IMG/profil.jpeg"
-            alt="Foto profil"
-            onerror="
-              this.style.display = 'none';
-              this.nextElementSibling.style.display = 'grid';
-            "
-          />
-          <div class="photo-placeholder">
-            <i class="fas fa-user"></i><span>Ganti dengan foto profil</span>
-          </div>
-          <div class="floating-card">
-            <i class="fas fa-graduation-cap"></i>
-            <div>
-              <strong>Academic & Research</strong
-              ><small>Technology Enthusiast</small>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+<header>
+<div class="logo">MH <span>.</span></div>
+<nav>
+<a href="#about">About</a>
+<a href="#pendidikan">Pendidikan</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
 
-    <section class="section about" id="about">
-      <div class="container">
-        <div class="section-heading">
-          <span>ABOUT ME</span>
-          <h2>Discover My <strong>Profile</strong></h2>
-          <p>
-            Mengenal lebih dekat profil, perjalanan, dan bidang keahlian saya.
-          </p>
-        </div>
-        <div class="about-grid">
-          <div class="about-info">
-            <h3>Information Technology Student who loves coding & editing.</h3>
-            <p>
-             Hello! I'm Masaril Harom, mahasiswa S1 Teknologi Informasi
-              di Universitas Teknologi Mataram angkatan 2025.
-              I'm passionate about Artificial Intelligence, Web Development, and creating digital content.
-            </p>
-            <p> 
-              Berasal dari jurusan Bahasa di MA Abu Dar Da, I bring communication skills and creativity into 
-              the world of technology. Selain kuliah, I also enjoy editing videos and making content for social media.
-             
-            </p>
-            <a href="ASSETS/CV-Masaril.pdf.pdf" class="btn-primary" download>Download CV</a>
-          </div>
-          <div class="about-details">
-            <div class="detail-item">
-              <i class="fas fa-user"></i>
-              <div><small>Nama Lengkap</small><strong>Masaril harom</strong></div>
-            </div>
-            <div class="detail-item">
-              <i class="fas fa-briefcase"></i>
-              <div>
-                <small>Profesi</small><strong>Mahasiswa Teknologi Informasi</strong>
-              </div>
-            </div>
-            <div class="detail-item">
-              <i class="fas fa-graduation-cap"></i>
-              <div>
-                <small>Pendidikan</small><strong>Sarjana Student (S1)</strong>
-              </div>
-            </div>
-            <div class="detail-item">
-              <i class="fas fa-map-marker-alt"></i>
-              <div><small>Lokasi</small><strong> NUSA TENGGARA BARAT </strong></div>
-            </div>
-            <div class="detail-item">
-              <i class="fas fa-envelope"></i>
-              <div><small>Email</small><strong>aril232324@gmail.com</strong></div>
-            </div>
-            <div class="detail-item">
-              <i class="fas fa-globe"></i>
-              <div>
-                <small>Instagram</small><strong>@masaril_harom</strong>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+<div class="hero">
+  <div>
+    <h1>Masaril Harom<span>Mahasiswa S1 Teknologi Informasi<br>Universitas Teknologi Mataram</span></h1>
+    <div class="badge">• Angkatan 2025 • AI • Web Development • Video Editing</div><br>
+    <p style="max-width:480px;opacity:.85">Tertarik pada Artificial Intelligence, Web Development, dan Video Editing. Senang mempelajari hal baru serta membuat konten edukasi.</p><br>
+    <a class="btn" href="#projects">Lihat Projects →</a>
+    <a class="btn-outline" href="https://instagram.com/masaril_harom" target="_blank">Instagram</a>
+  </div>
+  <img src="profile.jpg" alt="Masaril Harom" class="profile-img">
+</div>
 
-    <section class="section skills" id="skills">
-      <div class="container">
-        <div class="section-heading">
-          <span>MY EXPERTISE</span>
-          <h2>Professional <strong>Skills</strong></h2>
-          <p>Kompetensi dan bidang keahlian yang saya kembangkan.</p>
-        </div>
-        <div class="skills-grid">
-          <article class="skill-card">
-            <i class="fas fa-brain"></i>
-            <h3>Artificial Intelligence</h3>
-            <p>Memplajari dasar sistem cerdas dan model pemblajaran mesin.</p>
-          </article>
-          <article class="skill-card">
-            <i class="fas fa-eye"></i>
-            <h3>Computer Vision</h3>
-            <p>
-              Memplajari dasar Image processing dan Image classification.
-            </p>
-          </article>
-          <article class="skill-card">
-            <i class="fas fa-chart-line"></i>
-            <h3>Web Development</h3>
-            <p>Pengembangan website menggunakan HTML, CSS, dan JavaScript.</p>
-          </article>
-          <article class="skill-card">
-            <i class="fas fa-code"></i>
-            <h3>Web Development</h3>
-            <p>
-              Mahir mengedit video menggunakan aplikasi  capcut untuk konten tiktok dan media sosial
-              dengan stroytelling yang menarik.
-            </p>
-          </article>
-          <article class="skill-card">
-            <i class="fas fa-book-open"></i>
-            <h3>Python programming</h3>
-            <p>
-              Memplajari dasar python untuk pemograman dan pengolahan data.
-            </p>
-          </article>
-          <article class="skill-card">
-            <i class="fas fa-chalkboard-teacher"></i>
-            <h3>Communication & Bahasa</h3>
-            <p>Kemampuan komunikasi dan Bahasa,dari latar belakang jurusan Bahasadi MA Abu Dar Da'.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+<section id="about">
+<h2>Tentang Saya</h2>
+<p>Mahasiswa S1 Teknologi Informasi Universitas Teknologi Mataram angkatan 2025. Berasal dari jurusan Bahasa di MA Abu Dar Da.</p>
+</section>
 
-    <section class="section experience" id="experience">
-      <div class="container">
-        <div class="section-heading">
-          <span>MY JOURNEY</span>
-          <h2>Education & <strong>Experience</strong></h2>
-          <p>Perjalanan pendidikan dan pengalaman profesional.</p>
-        </div>
-        <div class="timeline">
-          <article class="timeline-item">
-            <span class="timeline-date">2025 - Present</span>
-            <h3>Mahasiswa S1 teknologi Informasi </h3>
-            <h4>Universitas Teknologi Mataram</h4>
-            <p> 
-              Mahasiswa Teknologi Informasi angkatan 2025 yang fokus memplajari
-              Artificial Intelegence, Machine Learning, dan Computer Version,
-              serta pengembangan teknologi digital.
-            </p>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-date"> 2025 - Present</span>
-            <h3>Project kuliah & Self Learning</h3>
-            <h4>Independent Project</h4>
-            <p>
-              Mengerjakan project perkuliahan  dan project mandiri berbasis web dan AI,
-              termasuk membangun portofolio,website,dan eksplorasi machine learning.
-            </p>
-          </article>
-          <article class="timeline-item">
-            <span class="timeline-date">2022 - 2025</span>
-            <h3>MA ABU DAR DA' </h3>
-            <h4>MA ABU DAR DA'</h4>
-            <p>
-              Lulus dari jurusan Bahasa dan mulai tertarik pada dunia teknologi dan pemrograman,
-              hingga akhirnya melanjutkan kuliah di bidang teknologi informasi.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
+<section id="pendidikan">
+<h2>Pendidikan</h2>
+<div class="timeline">
+<p><b>Universitas Teknologi Mataram</b> — S1 Teknologi Informasi (2025 – Sekarang)</p>
+<p><b>MA Abu Dar Da</b> — Jurusan Bahasa (2022 – 2025)</p>
+<p><b>MTs Abu Dar Da</b> (2019 – 2022)</p>
+</div>
+</section>
 
-    <section class="section research" id="research">
-      <div class="container">
-        <div class="section-heading">
-          <span>MY WORK</span>
-          <h2>Projects</h2>
-          <p>
-            Beberapa project yang sedang saya kerjakan dan plajari.
-          </p>
-        </div>
-        <div class="research-grid">
-          <article class="research-card">
-            <div class="research-icon"><i class="fas fa-robot"></i></div>
-            <span>WEB DEVELOPMENT</span>
-            <h3>Portofolio website pribadi</h3>
-            <p>
-              Membuat website portofolio pribadi menggunakan HTML, CSS, dan JavaScript sebagai
-               media untuk menampilkan profil, skill, dan project.
-            </p>
-            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
-          </article>
-          <article class="research-card">
-            <div class="research-icon"><i class="fas fa-image"></i></div>
-            <span>VIDEO EDITIMG</span>
-            <h3>Konten vidoe  Tiktok </h3>
-            <p>
-              Membuat dan mengedit konten video menggunakan capcut dengan berfokus pada
-              storytelling dan editing yang menarik untuk media sosial.
-            </p>
-            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
-          </article>
-          <article class="research-card">
-            <div class="research-icon"><i class="fas fa-database"></i></div>
-            <span>ARTIFICIAL INTELLIGENCE</span>
-            <h3>Belajar dasar AI & python</h3>
-            <p>
-              Memplajari dasar python dan konsep Artificial Intelligence melalui prohect
-              kecil dan latihan mandiri selama kuliah din teknologi infomasi.
-            </p>
-            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
-          </article>
-        </div>
-      </div>
-    </section>
+<section id="skills">
+<h2>Keahlian</h2>
+<div class="skill">HTML / CSS<div class="bar"><div style="width:75%"></div></div></div>
+<div class="skill">Python (Dasar)<div class="bar"><div style="width:60%"></div></div></div>
+<div class="skill">AI (Dasar)<div class="bar"><div style="width:55%"></div></div></div>
+<div class="skill">Video Editing - CapCut<div class="bar"><div style="width:80%"></div></div></div>
+<div class="skill">Komunikasi & Kerja Sama Tim<div class="bar"><div style="width:85%"></div></div></div>
+</section>
 
-    <section class="section contact" id="contact">
-      <div class="container">
-        <div class="contact-box">
-          <span>GET IN TOUCH</span>
-          <h2>Let's Work Together</h2>
-          <p>
-            Open for collaboration, belajar bareng, project kecil, dan sharing 
-        seputar teknologi, AI, dan content creation.
-          </p>
-          <a href="mailto:aril232324@gmail.com" class="btn-primary"
-            >Contact Me <i class="fas fa-paper-plane"></i
-          ></a>
-        </div>
-      </div>
-    </section>
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card"><small>Web • HTML & CSS</small><h3>Portfolio Website Pribadi</h3><p>Website portfolio pribadi yang menampilkan profil, pendidikan, dan project.</p><br><a href="https://aril232324-dotcom.github.io/web-portofolio/">Lihat Live →</a></div>
+<div class="card"><small>Konten • Video Editing</small><h3>Konten Edukasi TikTok</h3><p>Membuat konten edukasi melalui video editing di CapCut.</p><br><a href="https://instagram.com/masaril_harom">Lihat IG →</a></div>
+<div class="card"><small>AI • Python</small><h3>Belajar AI & Python</h3><p>Mempelajari dasar AI dan Python sebagai fondasi project AI selanjutnya.</p><br><a href="#">On Progress →</a></div>
+</div>
+</section>
 
-    <footer>
-      <div class="container footer-content">
-        <a href="#home" class="logo">PORTO<span>FOLIO.</span></a>
-        <p>© 2026 Personal Portfolio. All Rights Reserved.</p>
-        <div class="footer-social">
-          <a href="https://www.instagram.com/masaril_harom?fqnt=MTU5ODZibzJpamxnZQ=="><i class="fab fa-instagram"></i></a>
-          <a href="https://www.tiktok.com/@masaril_harom?_r=1&_t=ZS-9BwpwmBUduf"><i class="fab fa-tiktok"></i></a>
-          <a href="https://youtube.com/@ariel-r6c3h?si=Odakw57cWUrpPDnx"><i class="fab fa-youtube"></i></a>
-        </div>
-      </div>
-    </footer>
+<section id="contact">
+<h2>Contact Me</h2>
+<p>Email: aril232324@email.com<br>Instagram: @masaril_harom<br>Lokasi: Mataram, NTB</p><br>
+<a class="btn" href="mailto:aril232324@email.com">Kirim Email</a>
+</section>
 
-    <script src="ASSETS/JS/script.js"></script>
-  </body>
+<footer>© 2026 Masaril Harom • Universitas Teknologi Mataram</footer>
+
+</body>
 </html>
